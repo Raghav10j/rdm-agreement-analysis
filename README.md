@@ -141,10 +141,4 @@ Generated files (excluded from git via .gitignore):
 - `*.csv` - Results tables
 - `*.npy` - RDM matrices
 
-## License
 
-[Add your license here]
-
-## Author
-
-Raghav Jain - https://github.com/raghav10j
